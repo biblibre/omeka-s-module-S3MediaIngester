@@ -49,7 +49,6 @@ class FileSelectorController extends AbstractActionController
             $files[] = $keyNode->textContent;
         }
 
-
         $view = new ViewModel;
         $view->setTerminal(true);
         $view->setVariable('source', $source);

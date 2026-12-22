@@ -1,11 +1,6 @@
 <?php
 namespace S3MediaIngester\Media\Ingester;
 
-use Laminas\Form\Element\Hidden;
-use Laminas\Form\Element\Radio;
-use Laminas\Form\Element\Select;
-use Laminas\Form\Element\Text;
-use Laminas\Form\Fieldset;
 use Laminas\Log\LoggerInterface;
 use Laminas\View\Renderer\PhpRenderer;
 use Omeka\Api\Request;
@@ -163,4 +158,3 @@ class S3 implements IngesterInterface
         return $valueOptions;
     }
 }
-

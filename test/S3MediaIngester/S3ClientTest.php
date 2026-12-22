@@ -4,7 +4,6 @@ namespace S3MediaIngester\Test;
 
 use DateTime;
 use Laminas\Http\Request;
-use S3MediaIngester\S3Client;
 
 class S3ClientTest extends TestCase
 {
