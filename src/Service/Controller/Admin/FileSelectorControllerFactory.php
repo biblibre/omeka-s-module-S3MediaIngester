@@ -7,7 +7,7 @@ use S3MediaIngester\Controller\Admin\FileSelectorController;
 
 class FileSelectorControllerFactory implements FactoryInterface
 {
-    public function __invoke(ContainerInterface $services, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $services, $requestedName, ?array $options = null)
     {
         $config = $services->get('Config');
         $s3Client = $services->get('S3MediaIngester\S3Client');

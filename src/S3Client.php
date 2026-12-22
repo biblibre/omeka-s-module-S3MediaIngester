@@ -28,7 +28,7 @@ class S3Client
         $this->config = $config;
     }
 
-    public function listObjects(string $prefix = null, string $delimiter = '/'): Response
+    public function listObjects(?string $prefix = null, string $delimiter = '/'): Response
     {
         $request = new Request();
         $request->setMethod('GET');

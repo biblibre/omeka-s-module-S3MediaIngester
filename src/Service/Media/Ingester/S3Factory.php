@@ -8,7 +8,7 @@ use S3MediaIngester\Media\Ingester\S3;
 
 class S3Factory implements FactoryInterface
 {
-    public function __invoke(ContainerInterface $services, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $services, $requestedName, ?array $options = null)
     {
         $tempFileFactory = $services->get('Omeka\File\TempFileFactory');
         $validator = $services->get('Omeka\File\Validator');
